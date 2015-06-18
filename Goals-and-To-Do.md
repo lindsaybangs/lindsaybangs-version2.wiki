@@ -5,6 +5,8 @@ Like, Right Now:
 Issues:
 - ~~get resume to open in a new window~~
 - Update text-muted colour to match theme
+- Something to indicate in Resume that President and Secretary are under the same category etc.
+- back button for grades page
 
 First Iteration
 - Carousel of images for About page
