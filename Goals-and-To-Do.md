@@ -4,6 +4,7 @@ Like, Right Now:
 
 Issues:
 - ~~get resume to open in a new window~~
+- Update text-muted colour to match theme
 
 First Iteration
 - Carousel of images for About page
@@ -13,3 +14,4 @@ Huh:
 
 Second Iteration:
 - Accessibility!!!
+- Work an archive into the page?  Archive page exists, but is not in navigation
